@@ -1,0 +1,21 @@
+name: l2_basic_lab
+
+topology:
+  nodes:
+    br1:
+      kind: linux
+      image: alpine:latest
+    br2:
+      kind: linux
+      image: alpine:latest
+    host1:
+      kind: linux
+      image: alpine:latest
+    host2:
+      kind: linux
+      image: alpine:latest
+  links:
+    - endpoints: ["host1:eth1", "br1:eth1"]
+    - endpoints: ["host2:eth1", "br2:eth1"]
+    - endpoints: ["br1:eth2", "br2:eth2"]
+    - endpoints: ["br1:eth3", "br2:eth3"]
