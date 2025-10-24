@@ -23,7 +23,7 @@ MAC адреса хостов:
 
 ![](pic/ping.png)
 
-Содержимое MAc таблиц бриждей после пинга
+Содержимое MAС таблиц бриждей после пинга
 
 ![alt text](pic/mac_br0_after_ping.png) 
 ![alt text](pic/mac_br1_after_ping.png)
